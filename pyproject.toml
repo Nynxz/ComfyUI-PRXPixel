@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-prxpixel"
+description = "Photoroom PRXPixel (prxpixel-t2i) — pixel-space text-to-image (~7B DiT + Qwen3-VL) for ComfyUI."
+version = "0.1.0"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Nynxz/ComfyUI-PRXPixel"
+
+[tool.comfy]
+PublisherId = "nynxz"
+DisplayName = "ComfyUI PRXPixel"
+Icon = "https://avatars.githubusercontent.com/u/60878743?v=4"
+Repository = "https://github.com/Nynxz/ComfyUI-PRXPixel"
